@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "ATHAMLEGAND",
   "bot-account": {
     "username": "PerzaanLive",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 75375,
+    "ip": " DevilVampire11.aternos.me",
+    "port": 33396,
     "version": "1.21.1"
   },
   "position": {
